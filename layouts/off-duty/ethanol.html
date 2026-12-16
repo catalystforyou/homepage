@@ -1,0 +1,54 @@
+{{- $collection := readFile "static/data/spirits.json" | transform.Unmarshal (dict "format" "json") -}}
+{{- $moments := readFile "static/data/ethanol-moments.json" | transform.Unmarshal (dict "format" "json") -}}
+{{- $style := resources.Get "ethanol.css" | fingerprint -}}
+{{- $script := resources.Get "ethanol.js" | fingerprint -}}
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>{{ .Title }} | {{ site.Title }}</title>
+  <meta name="description" content="{{ .Description }}">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <link rel="icon" href="{{ "favicon.ico" | absURL }}">
+  {{ partial "templates/opengraph.html" . }}
+  {{ partial "templates/twitter_cards.html" . }}
+  {{ partial "templates/schema_json.html" . }}
+  <script>
+    let dark = matchMedia("(prefers-color-scheme: dark)").matches;
+    try {
+      const theme = localStorage.getItem("pref-theme");
+      if (theme) dark = theme === "dark";
+    } catch {}
+    document.documentElement.classList.toggle("night", dark);
+  </script>
+  <link rel="stylesheet" href="{{ $style.RelPermalink }}">
+  <script defer src="{{ $script.RelPermalink }}"></script>
+</head>
+<body>
+<header><div class="crumb"><a href="/" class="brand">Junren Li</a><span>/</span><a href="/off-duty/"><span>Off-duty</span></a></div><nav><a href="/research/">Research</a><a href="/widget/">Widget</a><button aria-label="Switch light or dark theme" id="night">◐</button></nav></header>
+<main>
+<div class="hero">
+<div><div class="micro">A photographic journal</div>
+<h1>EtOH <span class="formula">(1%–95%, aq)</span></h1>
+<p>Bottles, places, and the small things I remember about a drink.</p>
+<div class="row"><button data-id="R01">The Munich single cask ↗</button><button data-id="A10">Five wines at dinner ↗</button><button data-id="M08">Irish coffee ↗</button></div></div>
+<button id="cover" data-id="A07" aria-label="Open the Green Label photographs"></button></div>
+<div id="browse" class="tabrow"><nav class="tabs" id="tabs" aria-label="Browse the journal"></nav>
+<div class="chooser" id="chooser"><input type="search" id="search" aria-label="Search this section" placeholder="Search the collection"><select id="sort" aria-label="Sort entries"><option value="featured">Featured</option><option value="newest">Newest photo</option><option value="oldest">Oldest photo</option><option value="az">Name A–Z</option></select></div></div>
+<div class="filters" id="filters"></div><div id="list">
+  <noscript>
+    <h2>Collection</h2>
+    <ul>{{ range $collection }}<li><a href="{{ .image }}">{{ .title }}</a> · {{ .photoMonth }}</li>{{ end }}</ul>
+    <h2>Moments</h2>
+    <ul>{{ range $moments }}<li><a href="{{ or .image .link }}">{{ .title }}</a> · {{ .photoMonth }}</li>{{ end }}</ul>
+  </noscript>
+</div>
+</main>
+<footer><span>Dates refer to photographs. A single entry can include several bottles or views.</span><button id="top">Back to top ↑</button></footer>
+<dialog id="box" aria-label="Journal entry"><div class="framebar"><span class="micro" id="pos"></span><div class="row"><button aria-label="Previous entry" id="prev">←</button><button aria-label="Next entry" id="next">→</button><button id="close" aria-label="Close">×</button></div></div><div class="detail" id="detail"></div></dialog>
+
+<script type="application/json" id="catalogue">{{ dict "collection" $collection "moments" $moments | jsonify | safeJS }}</script>
+</body>
+</html>

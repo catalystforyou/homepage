@@ -1,0 +1,138 @@
+[
+  {
+    "id": "M01",
+    "title": "Snow in the courtyard",
+    "photoMonth": "2026-12",
+    "image": "https://img.junren.li/ethanol/380f8d20755218cb7337c552.jpg",
+    "caption": "Amber against fresh snow.",
+    "keywords": "雪夜，院子里的一杯"
+  },
+  {
+    "id": "M02",
+    "title": "Sunset at the marina",
+    "photoMonth": "2026-04",
+    "image": "https://img.junren.li/ethanol/58b8029f5f92fe4329f7fdd1.jpg",
+    "caption": "The sun almost touches the rim of the glass.",
+    "keywords": "把落日盛进杯里"
+  },
+  {
+    "id": "M03",
+    "title": "Stella Artois at the brewery",
+    "photoMonth": "2026-01",
+    "image": "https://img.junren.li/ethanol/12d2b6d4d4d8e2a7efa38ba1.jpg",
+    "additionalImages": [
+      "https://img.junren.li/ethanol/c8a2ea402ed7d7b17d66ede5.jpg"
+    ],
+    "caption": "Stella Artois on the glass, a copper kettle behind it.",
+    "keywords": "Stella Artois · 铜釜前的酒杯"
+  },
+  {
+    "id": "M04",
+    "title": "Whisky and chocolate",
+    "photoMonth": "2026-02",
+    "image": "https://img.junren.li/ethanol/d6fe6b9c84bb7774e5d77ddc.jpg",
+    "caption": "Four glasses lined up on a slab of slate.",
+    "keywords": "四杯品鉴与巧克力"
+  },
+  {
+    "id": "M05",
+    "title": "The paper crane",
+    "photoMonth": "2025-12",
+    "image": "https://img.junren.li/ethanol/9e8fa4d8accde3ae101dde66.jpg",
+    "caption": "Folded paper and clear ice share the spotlight.",
+    "keywords": "蓝色酒杯与纸鹤"
+  },
+  {
+    "id": "M06",
+    "title": "One olive, two glasses",
+    "photoMonth": "2025-12",
+    "image": "https://img.junren.li/ethanol/69e9272cde0d512c1614b8c6.jpg",
+    "caption": "A clear glass in front, a splash of red behind.",
+    "keywords": "两杯之间的一颗橄榄"
+  },
+  {
+    "id": "M07",
+    "title": "A little pink by the lake",
+    "photoMonth": "2025-07",
+    "image": "https://img.junren.li/ethanol/31068bed0dbbd7659d3dcf54.jpg",
+    "caption": "The drink and the horizon are almost perfectly parallel.",
+    "keywords": "湖面上的一抹粉红"
+  },
+  {
+    "id": "M08",
+    "title": "Irish coffee",
+    "photoMonth": "2024-12",
+    "image": "https://img.junren.li/ethanol/258a1cb66fb6eb0ac83f35d5.jpg",
+    "caption": "A layer of cream against old newsprint.",
+    "keywords": "Irish Coffee · 咖啡与旧报"
+  },
+  {
+    "id": "M09",
+    "title": "A tower in a wine glass",
+    "photoMonth": "2023-11",
+    "image": "https://img.junren.li/ethanol/c83b032911a21b9d039381a6.jpg",
+    "caption": "Just the right angle to fit it all in.",
+    "keywords": "杯中的塔影"
+  },
+  {
+    "id": "M10",
+    "title": "Two cups by the lake",
+    "photoMonth": "2022-06",
+    "image": "https://img.junren.li/ethanol/f890d342856d5b3a2745f162.jpg",
+    "caption": "An orange glow in the bottle, a tower in silhouette.",
+    "keywords": "夜湖边的双杯"
+  },
+  {
+    "id": "M11",
+    "title": "Wheat beer and snowy peaks",
+    "photoMonth": "2026-04",
+    "image": "https://img.junren.li/ethanol/9886406defe74c21d043daea.jpg",
+    "caption": "A swing-top bottle with a view.",
+    "keywords": "一瓶小麦啤酒与雪山"
+  },
+  {
+    "id": "M12",
+    "title": "An outdoor whisky tasting",
+    "photoMonth": "2025-10",
+    "image": "https://img.junren.li/ethanol/43fe7aa89c64df574b5d4b0e.jpg",
+    "caption": "A table full of bottles with illustrated labels.",
+    "keywords": "户外品鉴桌"
+  },
+  {
+    "id": "M13",
+    "title": "Craft beer in color",
+    "photoMonth": "2022-03",
+    "image": "https://img.junren.li/ethanol/cdba05ea31611a4b8eb77da1.jpg",
+    "caption": "A row of bright cans beside a dark bottle.",
+    "keywords": "一排精酿罐"
+  },
+  {
+    "id": "pub0",
+    "title": "First highball in Korea",
+    "photoMonth": "2024-10",
+    "image": "https://img.junren.li/camphoto_959030623.jpg",
+    "comment": "It was a standard highball made with regular whisky… however, this was the first alcoholic beverage I had after arriving in Korea. I had been abstinent for over a week because the convenience stores within UNIST do not sell alcohol, and there are no stores near the campus. This highball was truly my savior at that time."
+  },
+  {
+    "id": "pub1",
+    "title": "The special menu in Munich",
+    "photoMonth": "2025-06",
+    "image": "https://img.junren.li/IMG_3903.JPEG",
+    "comment": "Probably the finest whisky menu I had ever seen at that time—so many rare expressions and specialized bottlings."
+  },
+  {
+    "id": "pub2",
+    "title": "The regular menu in Munich",
+    "photoMonth": "2025-06",
+    "image": "https://img.junren.li/IMG_3904.JPEG",
+    "comment": "Even their regular menu was impressive; the design itself was very stylish."
+  },
+  {
+    "id": "pub4",
+    "title": "The bill for that night",
+    "photoMonth": "2025-06",
+    "link": "https://img.junren.li/IMG_3918.JPEG",
+    "caption": "Munich · An Irish pub",
+    "comment": "Spent about 100 euros (or more, I was just too happy to count) that night…"
+  }
+]

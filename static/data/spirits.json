@@ -12,8 +12,17 @@
     "rarity": 4,
     "notes": "Tanijan × Säntis Malt collab; matured in old oak beer casks, finished in wine casks.",
     "comment": "Matured in old oak beer casks and finished in wine casks, very special flavor.",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 4, "spicy": 2, "woody": 3, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 2,
+      "woody": 3,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "glenfarclas-25",
@@ -28,8 +37,17 @@
     "rarity": 3,
     "notes": "Long-aged sherry-cask Speyside; deep oak and dried fruit.",
     "comment": "Twenty-five years! It is likely older than I am (well, for sure).",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 4, "spicy": 3, "woody": 5, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 3,
+      "woody": 5,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-06",
+    "group": "Whisky"
   },
   {
     "id": "blair-athol-12-tnt",
@@ -45,8 +63,17 @@
     "rarity": 5,
     "notes": "Refill sherry butt then 1st-fill PX hogshead finish, cask TNT 250002, only 298 bottles.",
     "comment": "Single Cask. Only 298 bottles in this batch.",
-    "flavors": { "sweet": 5, "smoky": 2, "fruity": 4, "spicy": 4, "woody": 4, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 5,
+      "smoky": 2,
+      "fruity": 4,
+      "spicy": 4,
+      "woody": 4,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-06",
+    "group": "Whisky"
   },
   {
     "id": "arran-17",
@@ -61,8 +88,17 @@
     "rarity": 4,
     "notes": "Limited edition of 12,000 bottles; sherry-bomb maturation.",
     "comment": "Rare batch, only 12,000 bottles released. A total Sherry Bomb!",
-    "flavors": { "sweet": 5, "smoky": 1, "fruity": 5, "spicy": 3, "woody": 4, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 5,
+      "smoky": 1,
+      "fruity": 5,
+      "spicy": 3,
+      "woody": 4,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-06",
+    "group": "Whisky"
   },
   {
     "id": "ardbeg-spectacular",
@@ -77,8 +113,17 @@
     "rarity": 4,
     "notes": "Committee release; ex-red-wine casks meet Ardbeg's peat.",
     "comment": "Peat Monster!",
-    "flavors": { "sweet": 3, "smoky": 5, "fruity": 4, "spicy": 4, "woody": 3, "floral": 1 },
-    "rating": null
+    "flavors": {
+      "sweet": 3,
+      "smoky": 5,
+      "fruity": 4,
+      "spicy": 4,
+      "woody": 3,
+      "floral": 1
+    },
+    "rating": null,
+    "photoMonth": "2025-06",
+    "group": "Whisky"
   },
   {
     "id": "jw-gold-label-reserve",
@@ -93,8 +138,17 @@
     "rarity": 1,
     "notes": "Smooth, honey-forward blended Scotch.",
     "comment": "A reasonably good taste with a moderate price for a blended whisky.",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 3, "spicy": 2, "woody": 2, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 3,
+      "spicy": 2,
+      "woody": 2,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "hibiki-japanese-harmony",
@@ -109,8 +163,17 @@
     "rarity": 3,
     "notes": "Suntory's entry Hibiki; floral, mellow, hints of Mizunara.",
     "comment": "Exquisite and expensive. It was actually a gift from a friend, and I sincerely thank him for this.",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 4, "spicy": 2, "woody": 3, "floral": 5 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 2,
+      "woody": 3,
+      "floral": 5
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "clynelish-14",
@@ -125,8 +188,17 @@
     "rarity": 2,
     "notes": "Iconic Highland waxiness; ex-bourbon cask, slightly briny finish.",
     "comment": "A classic Highland style with its distinctive waxy notes and higher ABV.",
-    "flavors": { "sweet": 3, "smoky": 1, "fruity": 4, "spicy": 3, "woody": 3, "floral": 3 },
-    "rating": null
+    "flavors": {
+      "sweet": 3,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 3,
+      "woody": 3,
+      "floral": 3
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "jw-15-sherry-finish",
@@ -141,8 +213,17 @@
     "rarity": 2,
     "notes": "Blended malt finished in sherry casks; dried fruit & honey.",
     "comment": "A sherry-cask finished blend... but I wonder why they made this?",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 4, "spicy": 2, "woody": 3, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 2,
+      "woody": 3,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "glengoyne-12",
@@ -157,8 +238,17 @@
     "rarity": 2,
     "notes": "Unpeated, partially sherry-matured; toffee apples & citrus.",
     "comment": "",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 4, "spicy": 2, "woody": 3, "floral": 3 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 2,
+      "woody": 3,
+      "floral": 3
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "akashi-blue-label",
@@ -173,8 +263,17 @@
     "rarity": 3,
     "notes": "Eigashima Distillery blend; mild, lightly sherried.",
     "comment": "Mild, yet tasty Japanese whisky.",
-    "flavors": { "sweet": 3, "smoky": 1, "fruity": 3, "spicy": 2, "woody": 2, "floral": 3 },
-    "rating": null
+    "flavors": {
+      "sweet": 3,
+      "smoky": 1,
+      "fruity": 3,
+      "spicy": 2,
+      "woody": 2,
+      "floral": 3
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "jw-18-platinum",
@@ -189,8 +288,17 @@
     "rarity": 2,
     "notes": "Rebrand of Platinum Label; fruity blend with subtle smokiness.",
     "comment": "A decent, balanced blended whisky. The bottle itself features a unique design.",
-    "flavors": { "sweet": 4, "smoky": 2, "fruity": 4, "spicy": 3, "woody": 3, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 2,
+      "fruity": 4,
+      "spicy": 3,
+      "woody": 3,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "fenjiu-qinghua-20",
@@ -205,8 +313,17 @@
     "rarity": 3,
     "notes": "Classic light-aroma baijiu; sorghum, hint of green apple.",
     "comment": "Among all Baijiu, Fenjiu is my favorite. Qinghua 20 is undoubtedly a classic masterpiece. This was also a gift from a good friend.",
-    "flavors": { "sweet": 3, "smoky": 1, "fruity": 4, "spicy": 4, "woody": 1, "floral": 5 },
-    "rating": null
+    "flavors": {
+      "sweet": 3,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 4,
+      "woody": 1,
+      "floral": 5
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Baijiu"
   },
   {
     "id": "tobermory-hebridean-gin-1798",
@@ -221,8 +338,17 @@
     "rarity": 3,
     "notes": "Distilled on Tobermory's whisky stills; elderflower, tea, wild heather.",
     "comment": "I bought this simply because I love Tobermory's whisky, but this gin turned out to be an excellent spirit as well.",
-    "flavors": { "sweet": 2, "smoky": 1, "fruity": 3, "spicy": 3, "woody": 1, "floral": 5 },
-    "rating": null
+    "flavors": {
+      "sweet": 2,
+      "smoky": 1,
+      "fruity": 3,
+      "spicy": 3,
+      "woody": 1,
+      "floral": 5
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Other spirits"
   },
   {
     "id": "gourmet-berner-absinth",
@@ -237,8 +363,17 @@
     "rarity": 3,
     "notes": "Traditional absinthe with thujone; aniseed and wormwood-herbal.",
     "comment": "High ABV with thujone inside. Maybe it causes hallucinations, but I just used it to make a Sazerac. Also a gift from a dear friend in Germany.",
-    "flavors": { "sweet": 3, "smoky": 1, "fruity": 1, "spicy": 5, "woody": 1, "floral": 5 },
-    "rating": null
+    "flavors": {
+      "sweet": 3,
+      "smoky": 1,
+      "fruity": 1,
+      "spicy": 5,
+      "woody": 1,
+      "floral": 5
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Other spirits"
   },
   {
     "id": "deanston-12-sherry-china",
@@ -253,8 +388,17 @@
     "rarity": 3,
     "notes": "China-exclusive sherry finish; chocolate, orange marmalade, spice.",
     "comment": "Standard profile (Honey & Waxy), didn't leave a strong impression on me.",
-    "flavors": { "sweet": 3, "smoky": 1, "fruity": 3, "spicy": 2, "woody": 3, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 3,
+      "smoky": 1,
+      "fruity": 3,
+      "spicy": 2,
+      "woody": 3,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "laizhou-finest-select",
@@ -269,8 +413,17 @@
     "rarity": 2,
     "notes": "Young Chinese single malt; multi-cask fusion; pear & sponge cake notes.",
     "comment": "I bought this to support the domestic whisky industry. The palate is actually quite decent with some complex flavors, comparable to international brands. However, the finish is a bit short and watery—likely due to its young age, which only time can fix.",
-    "flavors": { "sweet": 3, "smoky": 1, "fruity": 4, "spicy": 2, "woody": 2, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 3,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 2,
+      "woody": 2,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "mysterious-islay-14-ib",
@@ -285,8 +438,17 @@
     "rarity": 5,
     "notes": "Duty-paid sample, Cask No.84, distilled 2009; explosive peat + sherry.",
     "comment": "I managed to get the last 200ml residue from a tasting event. It offers an explosive combination of peat and sherry flavors—pure magic.",
-    "flavors": { "sweet": 4, "smoky": 5, "fruity": 3, "spicy": 4, "woody": 4, "floral": 1 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 5,
+      "fruity": 3,
+      "spicy": 4,
+      "woody": 4,
+      "floral": 1
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "tobermory-12",
@@ -301,8 +463,17 @@
     "rarity": 2,
     "notes": "Gently sweet, unpeated, floral — Mull's island character without smoke.",
     "comment": "My favorite daily dram. Very balanced flavor and easy to drink, with a friendly price tag.",
-    "flavors": { "sweet": 3, "smoky": 1, "fruity": 3, "spicy": 2, "woody": 2, "floral": 4 },
-    "rating": null
+    "flavors": {
+      "sweet": 3,
+      "smoky": 1,
+      "fruity": 3,
+      "spicy": 2,
+      "woody": 2,
+      "floral": 4
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "glencadam-reserva-px",
@@ -317,8 +488,17 @@
     "rarity": 3,
     "notes": "Small batch Pedro Ximénez sherry cask finish; unchillfiltered.",
     "comment": "",
-    "flavors": { "sweet": 5, "smoky": 1, "fruity": 4, "spicy": 3, "woody": 3, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 5,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 3,
+      "woody": 3,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "singleton-12-sumptuous-delight",
@@ -333,8 +513,17 @@
     "rarity": 2,
     "notes": "Slow-batch distilled; sherry-finished sweet & nutty Singleton.",
     "comment": "Another one of my daily dram.",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 3, "spicy": 2, "woody": 3, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 3,
+      "spicy": 2,
+      "woody": 3,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "glenmorangie-original-10",
@@ -349,8 +538,17 @@
     "rarity": 1,
     "notes": "Ex-bourbon casks; smooth, creamy, orange / honey / vanilla / peach.",
     "comment": "",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 4, "spicy": 2, "woody": 2, "floral": 3 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 2,
+      "woody": 2,
+      "floral": 3
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "singleton-golden-autumn-orchard",
@@ -365,8 +563,17 @@
     "rarity": 3,
     "notes": "Travel-exclusive 1L bottling; bourbon + white oak double-maturation.",
     "comment": "Bought from the airport duty-free. I meant to keep it as a gift for friends, but I couldn't help but open it... and finally drank it all.",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 4, "spicy": 2, "woody": 3, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 2,
+      "woody": 3,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "glendronach-12",
@@ -381,8 +588,17 @@
     "rarity": 2,
     "notes": "PX + Oloroso sherry-matured; rich, fruity Highland.",
     "comment": "",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 5, "spicy": 3, "woody": 4, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 5,
+      "spicy": 3,
+      "woody": 4,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "arran-quarter-cask-bothy",
@@ -397,8 +613,17 @@
     "rarity": 3,
     "notes": "Natural cask strength quarter-cask matured; tropical fruit, spiced vanilla.",
     "comment": "An intense flavor bomb! (Vanilla & Cinnamon)",
-    "flavors": { "sweet": 5, "smoky": 1, "fruity": 5, "spicy": 5, "woody": 4, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 5,
+      "smoky": 1,
+      "fruity": 5,
+      "spicy": 5,
+      "woody": 4,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
   },
   {
     "id": "glenfarclas-12",
@@ -413,7 +638,705 @@
     "rarity": 1,
     "notes": "Entry Glenfarclas; sherry-sweet, dried fruit.",
     "comment": "",
-    "flavors": { "sweet": 4, "smoky": 1, "fruity": 4, "spicy": 3, "woody": 3, "floral": 2 },
-    "rating": null
+    "flavors": {
+      "sweet": 4,
+      "smoky": 1,
+      "fruity": 4,
+      "spicy": 3,
+      "woody": 3,
+      "floral": 2
+    },
+    "rating": null,
+    "photoMonth": "2025-12",
+    "group": "Whisky"
+  },
+  {
+    "id": "R01",
+    "title": "Glen Scotia Single Cask 21/77-3",
+    "photoMonth": "2025-06",
+    "image": "https://img.junren.li/ethanol/b73cdc115e7e26a61c543a9e.jpg",
+    "additionalImages": [
+      "https://img.junren.li/IMG_3907.JPEG"
+    ],
+    "caption": "Spring 2022 · First-fill Ruby Port hogshead",
+    "notes": "Distilled in June 2015 and bottled in January 2022. The front label identifies the single cask from the Munich pub. The back label was photographed seven seconds later.",
+    "group": "Whisky",
+    "category": "Whisky",
+    "keywords": "Glen Scotia · Single Cask 21/77-3"
+  },
+  {
+    "id": "A01",
+    "title": "Hakushu Single Malt & Johnnie Walker Blue Label",
+    "photoMonth": "2026-12",
+    "image": "https://img.junren.li/ethanol/5c09f02fdbcfce2a4e74046d.jpg",
+    "caption": "Two bottles on a snowy windowsill.",
+    "group": "Whisky",
+    "category": "Whisky",
+    "keywords": "白州单一麦芽 × Johnnie Walker Blue Label"
+  },
+  {
+    "id": "A02",
+    "title": "The Macallan 18 Double Cask",
+    "photoMonth": "2026-04",
+    "image": "https://img.junren.li/ethanol/1e2ab33b4049eb87d1a03b6c.jpg",
+    "caption": "2025 release",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 18,
+    "keywords": "The Macallan 18 · Double Cask"
+  },
+  {
+    "id": "A03",
+    "title": "The Macallan Harmony Collection",
+    "photoMonth": "2026-04",
+    "image": "https://img.junren.li/ethanol/ad786a2ca4a3d5de2635e77c.jpg",
+    "caption": "Inspired by Phoenix Honey Orchid Tea · JING",
+    "group": "Whisky",
+    "category": "Whisky",
+    "keywords": "The Macallan Harmony · Phoenix Honey Orchid Tea"
+  },
+  {
+    "id": "A04",
+    "title": "Milroy’s Clynelish 24",
+    "photoMonth": "2026-01",
+    "image": "https://img.junren.li/ethanol/5d2dd79cb51b8333bf693002.jpg",
+    "additionalImages": [
+      "https://img.junren.li/ethanol/ad2ebba1198ef0bfae8c08c0.jpg"
+    ],
+    "caption": "51.8% ABV",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 24,
+    "abv": 51.8,
+    "keywords": "Milroy’s · Clynelish 24"
+  },
+  {
+    "id": "A05",
+    "title": "Caol Ila 30",
+    "photoMonth": "2025-10",
+    "image": "https://img.junren.li/ethanol/d4321480693b64ff3b001624.jpg",
+    "caption": "Douglas Laing Old & Rare · 1980–2011",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 30,
+    "keywords": "Douglas Laing Old & Rare · Caol Ila 30"
+  },
+  {
+    "id": "A06",
+    "title": "Dram-Addicts Secret Highland 37",
+    "photoMonth": "2025-10",
+    "image": "https://img.junren.li/ethanol/6d26f52adbce4a2c1559b9f8.jpg",
+    "additionalImages": [
+      "https://img.junren.li/ethanol/c7d60ee27b6f151705e0390f.jpg"
+    ],
+    "caption": "1985–2022 · Sherry hogshead 1018 · 43.2% ABV",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 37,
+    "abv": 43.2,
+    "keywords": "Secret Highland 37 · Dram-Addicts"
+  },
+  {
+    "id": "A07",
+    "title": "Johnnie Walker Green Label 15",
+    "photoMonth": "2022-04",
+    "image": "https://img.junren.li/ethanol/05b545a9d709526941583734.jpg",
+    "additionalImages": [
+      "https://img.junren.li/ethanol/0af9450f51e51351269bb3cf.jpg"
+    ],
+    "caption": "Two frames by the lake, one at sunset.",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 15
+  },
+  {
+    "id": "A08",
+    "title": "LeVeL33 Brut Beer",
+    "photoMonth": "2025-07",
+    "image": "https://img.junren.li/ethanol/f06d5496ad612d6645abf87f.jpg",
+    "caption": "8.7% ABV · 750 mL",
+    "group": "Beer",
+    "category": "Beer",
+    "abv": 8.7,
+    "keywords": "LeVeL33 · Brut Beer"
+  },
+  {
+    "id": "A09",
+    "title": "Tripel Karmeliet",
+    "photoMonth": "2026-01",
+    "image": "https://img.junren.li/ethanol/ffa8c2ce71cec481bd390597.jpg",
+    "caption": "A bottle and its own glass.",
+    "group": "Beer",
+    "category": "Beer"
+  },
+  {
+    "id": "A10",
+    "title": "Lanson Le Blanc de Blancs",
+    "photoMonth": "2026-02",
+    "image": "https://img.junren.li/ethanol/1cfe0df6bc9a08da3928bd0a.jpg",
+    "caption": "Champagne",
+    "group": "Wine",
+    "category": "Wine",
+    "keywords": "Lanson · Le Blanc de Blancs"
+  },
+  {
+    "id": "A11",
+    "title": "Kweichow Moutai · 贵州茅台",
+    "photoMonth": "2022-01",
+    "image": "https://img.junren.li/ethanol/cc43b4e640c829f28857a746.jpg",
+    "caption": "53% ABV · 500 mL",
+    "group": "Baijiu",
+    "category": "Baijiu",
+    "abv": 53,
+    "keywords": "贵州茅台酒"
+  },
+  {
+    "id": "A12",
+    "title": "Ararat 15 · Праздничный",
+    "photoMonth": "2025-12",
+    "image": "https://img.junren.li/ethanol/209f6ff2d88284f3065219a2.jpg",
+    "additionalImages": [
+      "https://img.junren.li/ethanol/1da1a78221a2a3d08321af48.jpg"
+    ],
+    "caption": "Brandy",
+    "group": "Other spirits",
+    "category": "Other spirits",
+    "keywords": "Ararat · Праздничный 15"
+  },
+  {
+    "id": "B02",
+    "title": "Kavalan Solist Oloroso",
+    "photoMonth": "2026-09",
+    "image": "https://img.junren.li/ethanol/09d6cec312f0d7774cb37c08.jpg",
+    "caption": "Oloroso · Back label",
+    "group": "Whisky",
+    "category": "Whisky"
+  },
+  {
+    "id": "B03",
+    "title": "The Macallan 12 Sherry Oak Cask",
+    "photoMonth": "2026-08",
+    "image": "https://img.junren.li/ethanol/a82c5f8b9c306d6a2c645ca1.jpg",
+    "additionalImages": [
+      "https://img.junren.li/ethanol/2be0d4f7ba28eb5952c11d07.jpg"
+    ],
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 12,
+    "keywords": "The Macallan 12 · Sherry Oak Cask"
+  },
+  {
+    "id": "B04",
+    "title": "Bowmore 16",
+    "photoMonth": "2026-06",
+    "image": "https://img.junren.li/ethanol/a1e421db619596cf13ae8ecc.jpg",
+    "caption": "Ruby Port Cask Finish",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 16,
+    "keywords": "Bowmore 16 · Ruby Port Cask Finish"
+  },
+  {
+    "id": "B05",
+    "title": "Bowmore 14",
+    "photoMonth": "2026-06",
+    "image": "https://img.junren.li/ethanol/9f1aed2ce736436bee745cf5.jpg",
+    "caption": "Bordeaux Cask Finish",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 14,
+    "keywords": "Bowmore 14 · Bordeaux Cask Finish"
+  },
+  {
+    "id": "B06",
+    "title": "Glenmorangie Quinta Ruban 14",
+    "photoMonth": "2026-06",
+    "image": "https://img.junren.li/ethanol/c900eca0f14a02fb5da13487.jpg",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 14,
+    "keywords": "Glenmorangie · Quinta Ruban 14"
+  },
+  {
+    "id": "B07",
+    "title": "Bowmore 15",
+    "photoMonth": "2026-06",
+    "image": "https://img.junren.li/ethanol/8e921a93c099a27d3aad457d.jpg",
+    "caption": "Sherry Cask Finish",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 15,
+    "keywords": "Bowmore 15 · Sherry Cask Finish"
+  },
+  {
+    "id": "B08",
+    "title": "Singhbräu Indian Pale Ale",
+    "photoMonth": "2026-05",
+    "image": "https://img.junren.li/ethanol/a0bb8cbf4a3eba182eadcae5.jpg",
+    "group": "Beer",
+    "category": "Beer",
+    "keywords": "Singhbräu · Indian Pale Ale"
+  },
+  {
+    "id": "B09",
+    "title": "Taylor’s Port Flight",
+    "photoMonth": "2026-03",
+    "image": "https://img.junren.li/ethanol/c1e5ae364a7fba6ade6b0f7c.jpg",
+    "additionalImages": [
+      "https://img.junren.li/ethanol/d5e6ebc2125f2176fff49f64.jpg"
+    ],
+    "caption": "Three pours, from pale gold to deep ruby.",
+    "group": "Wine",
+    "category": "Wine",
+    "keywords": "Taylor’s · 波特酒三杯品鉴"
+  },
+  {
+    "id": "B10",
+    "title": "Jean-Max Roger Sancerre 2022",
+    "photoMonth": "2026-02",
+    "image": "https://img.junren.li/ethanol/0f6974c1a313cb7341c84d30.jpg",
+    "caption": "Cuvée La Grange Dîmière",
+    "group": "Wine",
+    "category": "Wine",
+    "keywords": "Jean-Max Roger · Sancerre 2022"
+  },
+  {
+    "id": "B11",
+    "title": "Jérôme Chezeaux Bourgogne Aligoté 2024",
+    "photoMonth": "2026-02",
+    "image": "https://img.junren.li/ethanol/5fe283f9ac07261e294ab299.jpg",
+    "group": "Wine",
+    "category": "Wine",
+    "keywords": "Jérôme Chezeaux · Bourgogne Aligoté 2024"
+  },
+  {
+    "id": "B12",
+    "title": "Il Seggio Bolgheri 2023",
+    "photoMonth": "2026-02",
+    "image": "https://img.junren.li/ethanol/280e021c94207fde33debbb2.jpg",
+    "caption": "Poggio al Tesoro",
+    "group": "Wine",
+    "category": "Wine",
+    "keywords": "Il Seggio · Bolgheri 2023"
+  },
+  {
+    "id": "B13",
+    "title": "Pantelleria Passito Liquoroso DOC 2023",
+    "photoMonth": "2026-02",
+    "image": "https://img.junren.li/ethanol/1ba15408bd262a76944f5559.jpg",
+    "group": "Wine",
+    "category": "Wine",
+    "keywords": "Pantelleria · Passito Liquoroso DOC 2023"
+  },
+  {
+    "id": "B14",
+    "title": "El Cargol Vi Blanc",
+    "photoMonth": "2026-02",
+    "image": "https://img.junren.li/ethanol/a1f9ac3c69e3871983c698e3.jpg",
+    "caption": "37.5 cL",
+    "group": "Wine",
+    "category": "Wine",
+    "keywords": "El Cargol · Vi Blanc"
+  },
+  {
+    "id": "B15",
+    "title": "Living Souls Lochranza 9",
+    "photoMonth": "2026-01",
+    "image": "https://img.junren.li/ethanol/4a26efdfa6a2b6aaf0c429e0.jpg",
+    "additionalImages": [
+      "https://img.junren.li/ethanol/14469a7a2e6bc5afd5714a84.jpg"
+    ],
+    "caption": "First-fill bourbon cask · 55.0% ABV",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 9,
+    "abv": 55,
+    "keywords": "Living Souls · Lochranza 9"
+  },
+  {
+    "id": "B16",
+    "title": "Old Ballantruan 10",
+    "photoMonth": "2026-01",
+    "image": "https://img.junren.li/ethanol/bdca201a5e074652afb54959.jpg",
+    "caption": "The Peated Malt",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 10,
+    "keywords": "Old Ballantruan 10 · The Peated Malt"
+  },
+  {
+    "id": "B17",
+    "title": "Whitley Neill Gin & Aberlour 12",
+    "photoMonth": "2026-01",
+    "image": "https://img.junren.li/ethanol/50883549c8a79595011d1eca.jpg",
+    "caption": "London Dry Gin & Double Cask Scotch",
+    "group": "Mixed",
+    "category": "Mixed",
+    "keywords": "Whitley Neill Gin × Aberlour 12"
+  },
+  {
+    "id": "B18",
+    "title": "Redbreast 12",
+    "photoMonth": "2025-12",
+    "image": "https://img.junren.li/ethanol/35c32b30e7597819582b665a.jpg",
+    "caption": "Single Pot Still Irish Whiskey",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 12
+  },
+  {
+    "id": "B19",
+    "title": "Clynelish Distillers Edition",
+    "photoMonth": "2025-12",
+    "image": "https://img.junren.li/ethanol/f42756bc85e5e57dad9a5a5c.jpg",
+    "caption": "The copper-colored presentation tube",
+    "group": "Whisky",
+    "category": "Whisky",
+    "keywords": "Clynelish · Distillers Edition"
+  },
+  {
+    "id": "B20",
+    "title": "Knob Creek Kentucky Straight Rye",
+    "photoMonth": "2025-08",
+    "image": "https://img.junren.li/ethanol/a10cac4d2873cfa8476bd9b3.jpg",
+    "caption": "100 proof · Alongside Gourmet Berner Absinth",
+    "group": "Whisky",
+    "category": "Whisky",
+    "keywords": "Knob Creek · Kentucky Straight Rye"
+  },
+  {
+    "id": "B21",
+    "title": "Château Mouton Rothschild 1979",
+    "photoMonth": "2025-07",
+    "image": "https://img.junren.li/ethanol/a6a2a560ab3167dfaba05a27.jpg",
+    "caption": "Pauillac",
+    "group": "Wine",
+    "category": "Wine"
+  },
+  {
+    "id": "B23",
+    "title": "DjuDju Pineapple Beer",
+    "photoMonth": "2025-06",
+    "image": "https://img.junren.li/ethanol/3c1d15452f4577f41ca92743.jpg",
+    "group": "Beer",
+    "category": "Beer",
+    "keywords": "DjuDju · Pineapple Beer"
+  },
+  {
+    "id": "B24",
+    "title": "The Glenlivet Distiller’s Reserve",
+    "photoMonth": "2025-01",
+    "image": "https://img.junren.li/ethanol/1117860d06a3d0d1eb491474.jpg",
+    "caption": "Triple Cask Matured",
+    "group": "Whisky",
+    "category": "Whisky",
+    "keywords": "The Glenlivet · Distiller’s Reserve"
+  },
+  {
+    "id": "B25",
+    "title": "Château Dassault 2020",
+    "photoMonth": "2025-01",
+    "image": "https://img.junren.li/ethanol/b0bae69b243268cd391649fa.jpg",
+    "caption": "Saint-Émilion · Grand Cru Classé",
+    "group": "Wine",
+    "category": "Wine"
+  },
+  {
+    "id": "B26",
+    "title": "Johnnie Walker Blonde",
+    "photoMonth": "2024-12",
+    "image": "https://img.junren.li/ethanol/63a4f544a873c8edd7682b94.jpg",
+    "group": "Whisky",
+    "category": "Whisky"
+  },
+  {
+    "id": "B27",
+    "title": "Jack Daniel’s Tennessee Travelers",
+    "photoMonth": "2024-10",
+    "image": "https://img.junren.li/ethanol/6875be238f9115c2e8ee6809.jpg",
+    "caption": "Sweet & Oaky · 107 proof",
+    "group": "Whisky",
+    "category": "Whisky",
+    "keywords": "Jack Daniel’s Tennessee Travelers · Sweet & Oaky"
+  },
+  {
+    "id": "B28",
+    "title": "Jinro Gold · 진로골드",
+    "photoMonth": "2024-10",
+    "image": "https://img.junren.li/ethanol/946f408b785733c4052cb22f.jpg",
+    "caption": "Korean soju · Zero sugar",
+    "group": "Other spirits",
+    "category": "Other spirits"
+  },
+  {
+    "id": "B29",
+    "title": "Absolut Vodka",
+    "photoMonth": "2024-05",
+    "image": "https://img.junren.li/ethanol/06d8b70788e686c4750d3b0e.jpg",
+    "caption": "Rainbow bottle",
+    "group": "Other spirits",
+    "category": "Other spirits",
+    "keywords": "Absolut Vodka · 彩虹瓶"
+  },
+  {
+    "id": "B30",
+    "title": "Chinese Bayberry Wine · 杨梅酒",
+    "photoMonth": "2024-03",
+    "image": "https://img.junren.li/ethanol/a96d2513784d54cc4f06e435.jpg",
+    "caption": "30.0% ABV · 330 mL",
+    "group": "Other spirits",
+    "category": "Other spirits",
+    "abv": 30,
+    "keywords": "杨梅酒 · Chinese Bayberry Wine"
+  },
+  {
+    "id": "B31",
+    "title": "The Singleton of Glen Ord 13",
+    "photoMonth": "2023-12",
+    "image": "https://img.junren.li/ethanol/62e0b3eb877d348533c0d655.jpg",
+    "caption": "Golden Trésor · Sauternes Finish",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 13,
+    "keywords": "The Singleton of Glen Ord 13 · Golden Trésor"
+  },
+  {
+    "id": "B32",
+    "title": "Sauce-Aroma Baijiu · 酱香标样酒",
+    "photoMonth": "2023-11",
+    "image": "https://img.junren.li/ethanol/ca38a26a51cb0bde3d4587ff.jpg",
+    "caption": "53% ABV · 500 mL",
+    "group": "Baijiu",
+    "category": "Baijiu",
+    "abv": 53,
+    "keywords": "酱香标样酒"
+  },
+  {
+    "id": "B33",
+    "title": "Woodford Reserve",
+    "photoMonth": "2023-08",
+    "image": "https://img.junren.li/ethanol/ba4c4173ad7c781078644335.jpg",
+    "caption": "Two glasses over ice",
+    "group": "Whisky",
+    "category": "Whisky",
+    "keywords": "Woodford Reserve · 双杯"
+  },
+  {
+    "id": "B34",
+    "title": "Sandeman Late Bottled Vintage Porto",
+    "photoMonth": "2023-07",
+    "image": "https://img.junren.li/ethanol/8078621539b1aa17f11f8f49.jpg",
+    "caption": "Unfiltered",
+    "group": "Wine",
+    "category": "Wine",
+    "keywords": "Sandeman · Late Bottled Vintage Porto"
+  },
+  {
+    "id": "B35",
+    "title": "Glenkinchie 12",
+    "photoMonth": "2023-03",
+    "image": "https://img.junren.li/ethanol/ac2fb5690be1f1f14d343553.jpg",
+    "caption": "Single malt Scotch whisky",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 12
+  },
+  {
+    "id": "B36",
+    "title": "Bowmore 12 · 波摩",
+    "photoMonth": "2022-11",
+    "image": "https://img.junren.li/ethanol/bf51eb8415eca92757c40a7a.jpg",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 12
+  },
+  {
+    "id": "B37",
+    "title": "The Glenlivet 12",
+    "photoMonth": "2022-10",
+    "image": "https://img.junren.li/ethanol/096d5839c7ec3dfbae3ab86c.jpg",
+    "caption": "With The Macallan 12 Sherry Oak",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 12,
+    "keywords": "The Glenlivet 12 × Macallan 12"
+  },
+  {
+    "id": "B38",
+    "title": "The Macallan 12 Double Cask",
+    "photoMonth": "2022-06",
+    "image": "https://img.junren.li/ethanol/43a279c66a98df33fe89c573.jpg",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 12,
+    "keywords": "The Macallan 12 · Double Cask"
+  },
+  {
+    "id": "B39",
+    "title": "Hennessy V.S.O.P",
+    "photoMonth": "2020-10",
+    "image": "https://img.junren.li/ethanol/480c9099f3b9f0a7baf46b6b.jpg",
+    "caption": "Cognac",
+    "group": "Other spirits",
+    "category": "Other spirits",
+    "keywords": "Hennessy V.S.O.P · Cognac"
+  },
+  {
+    "id": "B40",
+    "title": "Hongxing Erguotou · 红星二锅头",
+    "photoMonth": "2020-07",
+    "image": "https://img.junren.li/ethanol/96a348c0e77abab259936b1d.jpg",
+    "group": "Baijiu",
+    "category": "Baijiu",
+    "keywords": "红星二锅头"
+  },
+  {
+    "id": "T01",
+    "title": "Jura · Caribbean Rum Cask & French Cognac Cask",
+    "photoMonth": "2026-01",
+    "image": "https://img.junren.li/ethanol/6135fa02c3802fd12fb656f9.jpg",
+    "group": "Whisky",
+    "category": "Whisky",
+    "keywords": "Jura · 两种桶型"
+  },
+  {
+    "id": "T02",
+    "title": "The Glenlivet 15 · French Oak",
+    "photoMonth": "2025-10",
+    "image": "https://img.junren.li/ethanol/0b6d47c5386de40626487d17.jpg",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 15
+  },
+  {
+    "id": "T03",
+    "title": "Ledaig 10",
+    "photoMonth": "2025-09",
+    "image": "https://img.junren.li/ethanol/d36f0b43691c4fb5a8af9559.jpg",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 10
+  },
+  {
+    "id": "T04",
+    "title": "Talisker Port Ruighe",
+    "photoMonth": "2024-01",
+    "image": "https://img.junren.li/ethanol/fa1aa55224b1779958bf80c4.jpg",
+    "caption": "Finished in port casks",
+    "group": "Whisky",
+    "category": "Whisky"
+  },
+  {
+    "id": "T05",
+    "title": "The Singleton of Dufftown · Luscious Nectar",
+    "photoMonth": "2022-06",
+    "image": "https://img.junren.li/ethanol/288ff7c3219260bf6bbe4396.jpg",
+    "caption": "12 years old",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 12,
+    "keywords": "The Singleton of Dufftown 12 · Luscious Nectar"
+  },
+  {
+    "id": "T06",
+    "title": "Glenfiddich 12",
+    "photoMonth": "2021-01",
+    "image": "https://img.junren.li/ethanol/249cdf4b9fa992cf2c1650d1.jpg",
+    "group": "Whisky",
+    "category": "Whisky",
+    "age": 12
+  },
+  {
+    "id": "T07",
+    "title": "Jack Daniel’s",
+    "photoMonth": "2020-12",
+    "image": "https://img.junren.li/ethanol/66454d4b0374d1e632e58327.jpg",
+    "caption": "Old No. 7 Tennessee Whiskey",
+    "group": "Whisky",
+    "category": "Whisky",
+    "keywords": "Jack Daniel’s · Old No. 7"
+  },
+  {
+    "id": "T08",
+    "title": "Wuliangye · 五粮液",
+    "photoMonth": "2023-02",
+    "image": "https://img.junren.li/ethanol/3fcf159625d65977e48c6391.jpg",
+    "group": "Baijiu",
+    "category": "Baijiu",
+    "keywords": "五粮液"
+  },
+  {
+    "id": "T09",
+    "title": "Niulanshan · 牛栏山陈酿",
+    "photoMonth": "2021-12",
+    "image": "https://img.junren.li/ethanol/0f919b493250ca18324f1bf3.jpg",
+    "group": "Baijiu",
+    "category": "Baijiu",
+    "keywords": "牛栏山陈酿"
+  },
+  {
+    "id": "T10",
+    "title": "Chamisul Fresh",
+    "photoMonth": "2024-10",
+    "image": "https://img.junren.li/ethanol/7fa6fb7874df2732f030cd1b.jpg",
+    "group": "Other spirits",
+    "category": "Other spirits",
+    "keywords": "참이슬 Fresh · 韩国烧酒"
+  },
+  {
+    "id": "T11",
+    "title": "Yanjing U8 · 燕京",
+    "photoMonth": "2023-05",
+    "image": "https://img.junren.li/ethanol/3a167653030a68454cad60e4.jpg",
+    "group": "Beer",
+    "category": "Beer",
+    "keywords": "燕京 U8"
+  },
+  {
+    "id": "T12",
+    "title": "Changyu Gold Medal Brandy · 张裕",
+    "photoMonth": "2023-11",
+    "image": "https://img.junren.li/ethanol/e686217c8ddda368c050e682.jpg",
+    "group": "Other spirits",
+    "category": "Other spirits",
+    "keywords": "张裕金奖白兰地"
+  },
+  {
+    "id": "T13",
+    "title": "Milk liqueur · 乳華",
+    "photoMonth": "2019-02",
+    "image": "https://img.junren.li/ethanol/e026dc884fbe9f5f9687473f.jpg",
+    "caption": "ミルクのお酒",
+    "group": "Other spirits",
+    "category": "Other spirits",
+    "keywords": "乳華 · ミルクのお酒"
+  },
+  {
+    "id": "T14",
+    "title": "NOVELTEA · The Tale of Oolong",
+    "photoMonth": "2019-02",
+    "image": "https://img.junren.li/ethanol/1065ae35b62db90ebece8f03.jpg",
+    "caption": "Oolong tea with whisky",
+    "group": "Other spirits",
+    "category": "Other spirits"
+  },
+  {
+    "id": "T15",
+    "title": "Baileys",
+    "photoMonth": "2018-12",
+    "image": "https://img.junren.li/ethanol/53c951ad3be3372877d23e72.jpg",
+    "caption": "The Original Irish Cream",
+    "group": "Other spirits",
+    "category": "Other spirits",
+    "keywords": "Baileys · The Original Irish Cream"
+  },
+  {
+    "id": "T16",
+    "title": "Callia Esperado",
+    "photoMonth": "2022-10",
+    "image": "https://img.junren.li/ethanol/6a4a9dec0d7fb2e3efa0aa50.jpg",
+    "group": "Wine",
+    "category": "Wine",
+    "keywords": "Callia · Esperado"
   }
 ]
